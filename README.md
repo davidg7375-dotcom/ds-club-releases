@@ -2,4 +2,4 @@
 
 כאן נמצאים קבצי ההתקנה של האפליקציה. האפליקציה מתעדכנת מכאן לבד.
 
-**להורדה:** [DSClub-1.20.apk](https://github.com/davidg7375-dotcom/ds-club-releases/raw/main/DSClub-1.20.apk)
+**להורדה:** [DSClub-1.24.apk](https://github.com/davidg7375-dotcom/ds-club-releases/raw/main/DSClub-1.24.apk)

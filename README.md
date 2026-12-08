@@ -2,4 +2,4 @@
 
 כאן נמצאים קבצי ההתקנה של האפליקציה. האפליקציה מתעדכנת מכאן לבד.
 
-**להורדה:** [DSClub-1.37.apk](https://github.com/davidg7375-dotcom/ds-club-releases/raw/main/DSClub-1.37.apk)
+**להורדה:** [DSClub-1.38.apk](https://github.com/davidg7375-dotcom/ds-club-releases/raw/main/DSClub-1.38.apk)
